@@ -6,8 +6,10 @@ Welcome to the backend wiki!
 Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
 login/ | - | login | - | -
-logout/ | logout | - | - | -
+logout/ | - | logout | - | -
 register/ | - | register | - | -
+
+Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
 study_groups/ | study_groups | create_group | - | -
 study_groups/<int:pk>/ | study_group_detail | - | e | a
