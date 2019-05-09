@@ -14,8 +14,8 @@ register/ | - | register | - | -
 Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
 study_groups/ | study_groups | create_group | - | -
-study_groups/<int:pk>/ | study_group_detail | - | e | a
-join_study_group/<int:pk> | d | a | e | a
+study_groups/<int:pk>/ | study_group_detail | - | - | delete_study_group
+join_study_group/<int:pk> | join_study_group | - | - | -
 study_meetings/ | d | a | e | a
 study_meetings/<int:pk>/ | d | a | e | a
 attendances/ | d | a | e | a
