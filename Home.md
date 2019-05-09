@@ -10,6 +10,7 @@ logout/ | - | logout | - | -
 register/ | - | register | - | -
 
 아래는 모두 header에 토큰이 필요하다.
+
 Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
 study_groups/ | study_groups | create_group | - | -
