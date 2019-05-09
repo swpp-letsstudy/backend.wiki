@@ -16,8 +16,8 @@ Url | GET | POST | PUT | DELETE
 study_groups/ | study_groups | create_group | - | -
 study_groups/<int:pk>/ | study_group_detail | - | - | delete_study_group
 join_study_group/<int:pk> | join_study_group | - | - | -
-study_meetings/ | d | a | e | a
-study_meetings/<int:pk>/ | d | a | e | a
+study_meetings/ | get_study_meetings | create_study_meeting | - | -
+study_meetings/<int:pk>/ | get_study_meeting | - | - | delete_study_meeting
 attendances/ | d | a | e | a
 
 ## details
