@@ -9,6 +9,7 @@ login/ | - | login | - | -
 logout/ | - | logout | - | -
 register/ | - | register | - | -
 
+아래는 모두 header에 토큰이 필요하다.
 Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
 study_groups/ | study_groups | create_group | - | -
@@ -18,9 +19,23 @@ study_meetings/ | d | a | e | a
 study_meetings/<int:pk>/ | d | a | e | a
 attendances/ | d | a | e | a
 
-details
-login/
+## details
+### login/ POST
 ```javascript
-{username: "user1", password: "1234"}
+{"username": "user1", "password": "1234"}
+```
+### logout/ POST
+헤더에 "Authorization": "Token akjhwekjqchwe" 붙여서 POST
+### register/ POST
+```javascript
+{"username": "user1", "password": "1234"}
+```
+성공시 "successed" status=201, username이 있을 경우 "exist" status=
+
+### study_groups/ GET
+해당 유저가 속해있는 study groups 반환
+### study_groups/ POST
+```javascript
+{"name": "group1", "info": "info1"}
 ```
 
