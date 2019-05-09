@@ -5,10 +5,12 @@ Welcome to the backend wiki!
 
 study_groups/
 
-Method | Resource | Verb | Explanation
--- | -- | -- | --
-index | /posts/ | GET | Returns all items
-create | /posts/ | POST | Create an item
-show | /posts/1/ | GET | Return a single item with id = 1
-update | /posts/1/ | PUT | Update item with id = 1
-delete | /posts/1/ | DELETE | Delete item with id = 1
+Url | GET | POST | PUT | DELETE
+-- | -- | -- | -- | --
+study_groups/ | d | a | e | a
+study_groups/<int:pk>/ | d | a | e | a
+join_study_group/<int:pk> | d | a | e | a
+study_meetings/ | d | a | e | a
+study_meetings/<int:pk>/ | d | a | e | a
+attendances/ | d | a | e | a
+
