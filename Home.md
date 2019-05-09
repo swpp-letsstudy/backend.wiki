@@ -4,6 +4,7 @@ Welcome to the backend wiki!
 # URL
 
 study_groups/
+
 Method | Resource | Verb | Explanation
 -- | -- | -- | --
 index | /posts/ | GET | Returns all items
