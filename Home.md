@@ -18,3 +18,9 @@ study_meetings/ | d | a | e | a
 study_meetings/<int:pk>/ | d | a | e | a
 attendances/ | d | a | e | a
 
+details
+login/
+```javascript
+{username: "user1", password: "1234"}
+```
+
