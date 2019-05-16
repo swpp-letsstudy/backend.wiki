@@ -64,10 +64,10 @@ Welcome to the backend wiki!
 - 여기서부터는 모두 header에 Authorization이 필요하다
 ### study_groups/
 
-GET
+- GET
 => 해당 유저가 속해있는 study groups 반환
 
-POST
+- POST
 ```javascript
 {
     "name": "group1",
@@ -79,18 +79,19 @@ POST
 
 ### study_groups/<int:pk>/
 
-GET
+- GET
 => 해당 유저, pk에 맞는 group detail 정보 반환
 
-
+- DELETE
+=> 해당하는 유저, pk에 맞는 group에서 유저 탈퇴 (owner일시 group 제거)
 
 
 ### user_settings/
 
-GET
+- GET
 => user setting 정보 반환
 
-POST
+- POST
 ```javascript
 {
     [USER_SETTINGS]
@@ -99,7 +100,16 @@ POST
 => user setting 저장 후 user setting 정보 반환
 
 
-### join_study_group/<int:pk>
+### join_study_group/<int:pk>/
+- GET
+=> pk에 맞는 group에 유저 가입
+
+
+###
+
+
+
+
 
 
 
