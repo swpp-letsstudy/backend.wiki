@@ -31,7 +31,7 @@ Welcome to the backend wiki!
 ----------
 ### login/
 
-POST
+- POST
 ```javascript
 {
     "username": [username],
@@ -43,7 +43,7 @@ POST
 
 ### register/
 
-POST
+- POST
 ```javascript
 {
     "username": [username],
@@ -55,7 +55,7 @@ POST
 
 ### logout/
 
-POST
+- POST
 헤더에 "Authorization": "Token akjhwekjqchwe" 붙여서 POST (request.data는 비움)
 => logout
 
