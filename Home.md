@@ -3,6 +3,7 @@ Welcome to the backend wiki!
 # Pages
 ## LOGIN
 ```/login```
+
 POST
 ```javascript
 {
