@@ -1,8 +1,35 @@
 Welcome to the backend wiki!
 
 # Pages
-## LOGIN
+----------
+### LOGIN
 ```/login```
+
+#### REGISTER
+```/register```
+
+### GROUP_LIST
+```/study_groups```
+
+#### USER_SETTING
+### GROUP_DETAIL
+#### GROUP_SETTING
+#### GROUP_TEST_LIST
+#### GROUP_FILE_LIST
+#### CHATTING
+#### GROUP_NOTICE_LIST
+#### GROUP_DETAIL_LIST
+### MEETING_DETAIL
+#### MEETING_TEST_LIST
+#### MEETING_FILE_LIST
+#### MEETING_NOTICE_LIST
+#### MEETING_NOTICE_DETAIL
+### TEST_DETAIL
+
+
+# URL
+----------
+### login/
 
 POST
 ```javascript
@@ -12,31 +39,47 @@ POST
 }
 ```
 
-### REGISTER
-```/register```
-
-## GROUP_LIST
-### USER_SETTING
-
-## GROUP_DETAIL
-### GROUP_SETTING
-### GROUP_TEST_LIST
-### GROUP_FILE_LIST
-### CHATTING
-### GROUP_NOTICE_LIST
-### GROUP_DETAIL_LIST
-
-## MEETING_DETAIL
-### MEETING_TEST_LIST
-### MEETING_FILE_LIST
-### MEETING_NOTICE_LIST
-### MEETING_NOTICE_DETAIL
-
-## TEST_DETAIL
+response
+```javascript
+{
+    "token": [token],
+    "username": [username],
+    "id": [user_id],
+}
+```
+=> response.data가 login 가능한지 확인하고 가능하다면 token, username, user_id 리턴
 
 
+### register/
 
-# URL
+POST
+```javascript
+{
+    "username": [username],
+    "password": [password],
+}
+```
+=> response.data가 register 가능한지 확인하고 가능하다면 register 후 status 리턴
+
+
+### logout/
+
+POST
+헤더에 "Authorization": "Token akjhwekjqchwe" 붙여서 POST (request.data는 비움)
+=> logout
+
+----------
+여기서부터는 모두 header에 Authorization이 필요하다
+### study_groups/
+
+GET
+=> 해당 유저가 속해있는 study groups 반환
+
+
+### study_groups/ POST
+```javascript
+{"name": "group1", "info": "info1"}
+```
 
 Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
@@ -55,23 +98,4 @@ study_meetings/ | get_study_meetings | create_study_meeting | - | -
 study_meetings/<int:pk>/ | get_study_meeting | - | - | delete_study_meeting
 attendances/ | d | a | e | a
 
-## details
-### login/ POST
-```javascript
-{"username": "user1", "password": "1234"}
-```
-### logout/ POST
-헤더에 "Authorization": "Token akjhwekjqchwe" 붙여서 POST
-### register/ POST
-```javascript
-{"username": "user1", "password": "1234"}
-```
-성공시 "successed" status=201, username이 있을 경우 "exist" status=
-
-### study_groups/ GET
-해당 유저가 속해있는 study groups 반환
-### study_groups/ POST
-```javascript
-{"name": "group1", "info": "info1"}
-```
 
