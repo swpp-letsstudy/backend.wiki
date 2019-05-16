@@ -1,5 +1,39 @@
 Welcome to the backend wiki!
 
+# Pages
+## LOGIN
+```/login```
+POST
+```javascript
+{
+    "username": [username],
+    "password": [password],
+}
+```
+
+### REGISTER
+```/register```
+
+## GROUP_LIST
+### USER_SETTING
+
+## GROUP_DETAIL
+### GROUP_SETTING
+### GROUP_TEST_LIST
+### GROUP_FILE_LIST
+### CHATTING
+### GROUP_NOTICE_LIST
+### GROUP_DETAIL_LIST
+
+## MEETING_DETAIL
+### MEETING_TEST_LIST
+### MEETING_FILE_LIST
+### MEETING_NOTICE_LIST
+### MEETING_NOTICE_DETAIL
+
+## TEST_DETAIL
+
+
 
 # URL
 
