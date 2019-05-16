@@ -27,15 +27,14 @@ Welcome to the backend wiki!
 => response.data가 register 가능한지 확인하고 가능하다면 register 후 status 리턴
 
 
+----------
+- 여기서부터는 모두 header에 Authorization이 필요하다
 ### logout/
 
 - POST
-헤더에 "Authorization": "Token akjhwekjqchwe" 붙여서 POST (request.data는 비움)
 => logout
 
 
-----------
-- 여기서부터는 모두 header에 Authorization이 필요하다
 ### study_groups/
 
 - GET
