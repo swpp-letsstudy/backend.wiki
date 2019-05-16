@@ -38,15 +38,6 @@ POST
     "password": [password],
 }
 ```
-
-response
-```javascript
-{
-    "token": [token],
-    "username": [username],
-    "id": [user_id],
-}
-```
 => response.data가 login 가능한지 확인하고 가능하다면 token, username, user_id 리턴
 
 
@@ -68,18 +59,56 @@ POST
 헤더에 "Authorization": "Token akjhwekjqchwe" 붙여서 POST (request.data는 비움)
 => logout
 
+
 ----------
-여기서부터는 모두 header에 Authorization이 필요하다
+- 여기서부터는 모두 header에 Authorization이 필요하다
 ### study_groups/
 
 GET
 => 해당 유저가 속해있는 study groups 반환
 
-
-### study_groups/ POST
+POST
 ```javascript
-{"name": "group1", "info": "info1"}
+{
+    "name": "group1",
+    "info": "info1",
+}
 ```
+=> data에 맞는 group 생성 후 해당 유저가 속해있는 study groups 반환
+
+
+### study_groups/<int:pk>/
+
+GET
+=> 해당 유저, pk에 맞는 group detail 정보 반환
+
+
+
+
+### user_settings/
+
+GET
+=> user setting 정보 반환
+
+POST
+```javascript
+{
+    [USER_SETTINGS]
+}
+```
+=> user setting 저장 후 user setting 정보 반환
+
+
+### join_study_group/<int:pk>
+
+
+
+
+
+
+
+
+
 
 Url | GET | POST | PUT | DELETE
 -- | -- | -- | -- | --
