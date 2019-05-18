@@ -64,7 +64,7 @@
 - "저장" 버튼 누를 때
 > POST user_setting/
 ```javascript
-{ username, password, nickname }
+{ username, password, info }
 ```
 
 - "탈퇴" 버튼 누를 때
