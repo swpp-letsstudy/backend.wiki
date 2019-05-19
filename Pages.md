@@ -40,7 +40,7 @@
 ## GROUP_LIST page : /groups
 ### 1. APIs
 - Constructor
-> GET study_groups/
+> GET groups/
 
 - "가입" 버튼 누를 때
 > GET [input_url]
@@ -81,7 +81,7 @@
 ## GROUP_DETAIL page : /groups/:id
 ### 1. APIs
 - Constructor
-> GET study_groups/<int:pk>/
+> GET groups/<int:pk>/
 
 
 ### 2. Redirect
@@ -128,7 +128,7 @@ Things to do
 ```
 
 - "탈퇴" 버튼 누를 때
-> DELETE study_groups/, groupID=<id>
+> DELETE groups/, groupID=<id>
 
 
 ### 2. Redirect
@@ -141,7 +141,7 @@ Things to do
 ## GROUP_FILE_LIST page : /files?groupID=<id>
 ### 1. APIs
 - Constructor
-> GET study_files/, groupID=<id>
+> GET files/, groupID=<id>
 
 - 특정 파일 업로드
 > ???
@@ -164,7 +164,7 @@ Things to do
 ## GROUP_TEST_LIST page : /tests?groupID=<id>
 ### 1. APIs
 - Constructor
-> GET study_tests/, groupID=<id>
+> GET tests/, groupID=<id>
 
 - ???
 > ???
@@ -181,7 +181,7 @@ Things to do
 ## TEST_DETAIL page : /tests/:id
 ### 1. APIs
 - Constructor
-> GET study_tests/<int:pk>/
+> GET tests/<int:pk>/
 
 
 ### 2. Redirect
@@ -195,7 +195,7 @@ Things to do
 ## GROUP_NOTICE_LIST page : /notices?groupID=<id>
 ### 1. APIs
 - Constructor
-> GET study_notices/, groupID=<id>
+> GET notices/, groupID=<id>
 
 
 ### 2. Redirect
@@ -214,10 +214,10 @@ Things to do
 ## GROUP_NOTICE_DETAIL page : /notices/:id?groupID=<id>
 ### 1. APIs
 - Constructor
-> GET study_notices/<int:pk>/, groupID=<id>
+> GET notices/<int:pk>/, groupID=<id>
 
 - "삭제" 버튼 누를 때
-> DELETE study_notices/<int:pk>/
+> DELETE notices/<int:pk>/
 
 
 
@@ -234,7 +234,7 @@ Things to do
 ## GROUP_NOTICE_CREATE page : /create_notices/?groupID=<id>
 ### 1. APIs
 - "저장" 버튼 누를 때
-> POST study_notices/, groupID=<id>
+> POST notices/, groupID=<id>
 > ```javascript
 > { title, contents }
 > ```
@@ -250,16 +250,16 @@ Things to do
 ## GROUP_NOTICE_EDIT page : /edit_notices/:id?groupID=<id>
 ### 1. APIs
 - Constructor
-> GET study_notices/<int:pk>/, groupID=<id>
+> GET notices/<int:pk>/, groupID=<id>
 
 - "저장" 버튼 누를 때
-> PUT study_notices/<int:pk>/, groupID=<id>
+> PUT notices/<int:pk>/, groupID=<id>
 > ```javascript
 > { title, contents }
 > ```
 
 - "수정" 버튼 누를 때
-> PUT study_notices/<int:pk>/
+> PUT notices/<int:pk>/
 > ```javascript
 > { title, contents }
 > ```
