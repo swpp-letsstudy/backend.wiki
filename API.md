@@ -3,7 +3,7 @@ Url | Method | Payload | Work
 -- | -- | -- | --
 login/ | POST | username, password | LOGIN
 logout/ | POST | - | LOGOUT
-register/ | POST | username, password, email | REGISTER
+register/ | POST | username, password | REGISTER
 signout/ | POST | - | SIGNOUT
 user_setting/ | GET | - | Get USER_SETTING
 user_setting/ | POST | USER_SETTING | Update USER_SETTING
