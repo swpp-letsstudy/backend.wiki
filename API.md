@@ -10,8 +10,8 @@ login/ | POST | username, password | LOGIN
 logout/ | POST | - | LOGOUT
 register/ | POST | username, password | REGISTER
 signout/ | POST | - | SIGNOUT
-user_setting/ | GET | - | Get user_setting
-user_setting/ | PUT | nickname, info | Update user_setting
+user_setting/ | GET | - | Get UserSetting
+user_setting/ | PUT | nickname, info | Update UserSetting
 groups/ | GET | - | Get user's Groups
 groups/ | POST | name, info | Create user's Group
 groups/1/ | GET | - | Get a Group
