@@ -11,7 +11,7 @@ logout/ | POST | - | LOGOUT
 register/ | POST | username, password | REGISTER
 signout/ | POST | - | SIGNOUT
 user_setting/ | GET | - | Get USER_SETTING
-user_setting/ | POST | USER_SETTING | Update USER_SETTING
+user_setting/ | PUT | USER_SETTING | Update USER_SETTING
 groups/ | GET | - | Get user's Groups
 groups/ | POST | name, info | Create user's Group
 groups/1/ | GET | - | Get a Group
@@ -34,6 +34,14 @@ meeting_notices/1/?meetingId=1 | GET | - | Get a MeetingNotice
 meeting_notices/1/?meetingId=1 | PUT | title, contents | Update a MeetingNotice
 meeting_notices/1/?meetingId=1 | DELETE | - | Delete a MeetingNotice
 attendance/?meetingId=1 | GET | - | Toggle an Attendance
+policies/?groupId=1 | GET | - | Get PolicySettings
+policies/?groupId=1 | POST | name, fine | Create PolicySetting
+meeting_fines/?meetingId=1 | GET | - | Get MeetingFines
+meeting_fines/?meetingId=1 | POST | policyId, fines_per_user | Create MeetingFine
+meeting_fines/1/?meetingId=1 | GET | Get a MeetingFine
+meeting_fines/1/?meetingId=1 | PUT | Update a MeetingFine
+meeting_fines/1/?meetingId=1 | DELETE | Delete a MeetingFine
+
 
 # Need to Add
 Url | Method | Payload | Work
