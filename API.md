@@ -1,3 +1,8 @@
+# Todos
+User tag 추가
+Group tag 달기
+tag 기반 추천 기능
+
 # APIs
 Url | Method | Payload | Work
 -- | -- | -- | --
