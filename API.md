@@ -8,7 +8,7 @@ Url | Method | Payload | Work
 -- | -- | -- | --
 login/ | POST | username, password | LOGIN
 logout/ | POST | - | LOGOUT
-register/ | POST | {username, password}, nickname | REGISTER
+register/ | POST | username, password, nickname | REGISTER
 signout/ | POST | - | SIGNOUT
 user_setting/ | GET | - | Get UserSetting
 user_setting/ | PUT | {username, password}, nickname | Update UserSetting
