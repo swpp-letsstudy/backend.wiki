@@ -37,9 +37,9 @@ attendance/?meetingId=1 | GET | - | Toggle an Attendance
 policies/?groupId=1 | GET | - | Get PolicySettings
 policies/?groupId=1 | POST | name, fine | Create PolicySetting
 meeting_fines/?meetingId=1 | GET | - | Get MeetingFines
-meeting_fines/?meetingId=1 | POST | policyId, fines_per_user | Create MeetingFine
+meeting_fines/?meetingId=1 | POST | policyId, {users:fines} | Create MeetingFine
 meeting_fines/1/?meetingId=1 | GET | - | Get a MeetingFine
-meeting_fines/1/?meetingId=1 | PUT | policyId, fines_per_user | Update a MeetingFine
+meeting_fines/1/?meetingId=1 | PUT | policyId, {users:fines} | Update a MeetingFine
 meeting_fines/1/?meetingId=1 | DELETE | - | Delete a MeetingFine
 
 
