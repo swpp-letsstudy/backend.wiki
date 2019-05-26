@@ -11,7 +11,7 @@ logout/ | POST | - | LOGOUT
 register/ | POST | username, password, nickname | REGISTER
 signout/ | POST | - | SIGNOUT
 user_setting/ | GET | - | Get UserSetting
-user_setting/ | PUT | nickname | Update UserSetting
+user_setting/ | PUT | username, password, nickname | Update UserSetting
 groups/ | GET | - | Get user's Groups
 groups/ | POST | name, info | Create user's Group
 groups/1/ | GET | - | Get a Group
