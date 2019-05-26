@@ -8,10 +8,10 @@ Url | Method | Payload | Work
 -- | -- | -- | --
 login/ | POST | username, password | LOGIN
 logout/ | POST | - | LOGOUT
-register/ | POST | username, password | REGISTER
+register/ | POST | username, password, nickname | REGISTER
 signout/ | POST | - | SIGNOUT
 user_setting/ | GET | - | Get UserSetting
-user_setting/ | PUT | nickname, info | Update UserSetting
+user_setting/ | PUT | nickname | Update UserSetting
 groups/ | GET | - | Get user's Groups
 groups/ | POST | name, info | Create user's Group
 groups/1/ | GET | - | Get a Group
