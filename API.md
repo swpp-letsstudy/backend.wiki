@@ -33,16 +33,16 @@ meeting_notices/?meetingId=1 | POST | title, contents | Create MeetingNotice
 meeting_notices/1/?meetingId=1 | GET | - | Get a MeetingNotice
 meeting_notices/1/?meetingId=1 | PUT | title, contents | Update a MeetingNotice
 meeting_notices/1/?meetingId=1 | DELETE | - | Delete a MeetingNotice
-attendance/?meetingId=1 | GET | - | Toggle an Attendance
+attendance/ | GET | - | Toggle an Attendance
 policies/?groupId=1 | GET | - | Get PolicySettings
-policies/?groupId=1 | POST | name, fine | Create PolicySetting
+policies/?groupId=1 | POST | name, amount | Create PolicySetting
 policies/1/?groupId=1 | GET | - | Get a PolicySetting
-policies/1/?groupId=1 | PUT | name, fine | Update a PolicySetting
+policies/1/?groupId=1 | PUT | name, amount | Update a PolicySetting
 policies/1/?groupId=1 | UPDATE | - | Delete a PolicySetting
 meeting_fines/?meetingId=1 | GET | - | Get MeetingFines
-meeting_fines/?meetingId=1 | POST | policyId, {users:fines} | Create MeetingFine
+meeting_fines/?meetingId=1 | POST | name, policy, [fines] | Create MeetingFine
 meeting_fines/1/?meetingId=1 | GET | - | Get a MeetingFine
-meeting_fines/1/?meetingId=1 | PUT | policyId, {users:fines} | Update a MeetingFine
+meeting_fines/1/?meetingId=1 | PUT | name, policy, [fines] | Update a MeetingFine
 meeting_fines/1/?meetingId=1 | DELETE | - | Delete a MeetingFine
 
 
