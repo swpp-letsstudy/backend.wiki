@@ -18,6 +18,7 @@ groups/1/ | GET | - | Get a Group
 groups/1/ | PUT | name, info | Update a Group
 groups/1/ | DELETE | - | Delete user in a Group
 join_group/?token=jq2v | GET | - | Join token's Group
+openclose_group/?groupId=1 | GET | - | Open or Close Group
 group_notices/?groupId=1 | GET | - | Get GroupNotices
 group_notices/?groupId=1 | POST | title, contents | Create GroupNotice
 group_notices/1/?groupId=1 | GET | - | Get a GroupNotice
